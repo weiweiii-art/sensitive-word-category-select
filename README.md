@@ -1,7 +1,7 @@
-﻿# 分类标准管理
+﻿# 敏感词分类选择交互
 
-敏感词管理 / 分类管理 CRUD 演示页（Ant Design）。
+敏感词一二三级分类选择交互演示页。
 
 ## 在线访问
 
-部署启用后见 GitHub Pages 链接。
+https://weiweiii-art.github.io/敏感词分类选择交互/

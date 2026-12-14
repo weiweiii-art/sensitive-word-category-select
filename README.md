@@ -4,4 +4,4 @@
 
 ## 在线访问
 
-https://weiweiii-art.github.io/敏感词分类选择交互/
+https://weiweiii-art.github.io/sensitive-word-category-select/

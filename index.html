@@ -79,6 +79,9 @@
     .table-card .ant-table-tbody > tr > td {
       vertical-align: middle;
     }
+    .admin-panel {
+      display: none;
+    }
     .picker-card {
       background: #fff;
       border-radius: 2px;
@@ -936,38 +939,40 @@
 
       return (
         <div className="page-wrap">
-          <Breadcrumb
-            style={{ marginBottom: 16 }}
-            items={[
-              { title: "敏感词管理" },
-              { title: "分类管理" },
-            ]}
-          />
-
-          <div className="filter-card">
-            <div className="filter-row">
-              <Form form={form} layout="inline">
-                <Form.Item label="三级分类" name="level3">
-                  <Input allowClear placeholder="请输入三级分类" style={{ width: 260 }} />
-                </Form.Item>
-              </Form>
-              <Button type="primary" icon={<SearchOutlined />} onClick={handleSearch}>
-                查询
-              </Button>
-              <Button type="primary" icon={<PlusOutlined />} onClick={openCreate}>
-                新增分类
-              </Button>
-            </div>
-          </div>
-
-          <div className="table-card">
-            <Table
-              rowKey="key"
-              bordered
-              columns={columns}
-              dataSource={displayRowsWithSpan}
-              pagination={false}
+          <div className="admin-panel">
+            <Breadcrumb
+              style={{ marginBottom: 16 }}
+              items={[
+                { title: "敏感词管理" },
+                { title: "分类管理" },
+              ]}
             />
+
+            <div className="filter-card">
+              <div className="filter-row">
+                <Form form={form} layout="inline">
+                  <Form.Item label="三级分类" name="level3">
+                    <Input allowClear placeholder="请输入三级分类" style={{ width: 260 }} />
+                  </Form.Item>
+                </Form>
+                <Button type="primary" icon={<SearchOutlined />} onClick={handleSearch}>
+                  查询
+                </Button>
+                <Button type="primary" icon={<PlusOutlined />} onClick={openCreate}>
+                  新增分类
+                </Button>
+              </div>
+            </div>
+
+            <div className="table-card">
+              <Table
+                rowKey="key"
+                bordered
+                columns={columns}
+                dataSource={displayRowsWithSpan}
+                pagination={false}
+              />
+            </div>
           </div>
 
           <div className="picker-card">
